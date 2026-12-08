@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>บทที่ 4 บัญญัติไตรยางศ์ ป.5</title><meta name="color-scheme" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--tx:#2d2a4a;--mu:#6b6887;--b:#dbeafe;--p:#ede9fe;--g:#d1fae5;--y:#fef9c3;--bd:#e5e7f5;--ac:#7c6cf0;--ok:#10b981;--no:#ef4444;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:Mali,"Sarabun",Tahoma,sans-serif;line-height:1.7;font-size:17px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:var(--bg);border-bottom:2px solid var(--bd)}
+nav button{flex:none;border:0;border-radius:99px;padding:8px 14px;background:var(--p);color:var(--tx);font:inherit;cursor:pointer}nav button.on{background:var(--ac);color:#fff}
+main{max-width:860px;margin:0 auto;padding:14px}section{display:none;animation:in .4s}section.on{display:block}@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.card{background:var(--b);border-radius:20px;padding:16px;margin:12px 0}.card.p{background:var(--p)}.card.g{background:var(--g)}.card.y{background:var(--y)}
+h1{font-size:30px;margin:6px 0}h2{margin:4px 0 8px}h3{margin:2px 0}.big{font-size:56px;animation:bob 2s infinite}@keyframes bob{50%{transform:translateY(-8px)}}
+.btn{border:0;border-radius:14px;padding:10px 18px;background:var(--ac);color:#fff;font:inherit;cursor:pointer;margin:4px 4px 4px 0}.btn.l{background:var(--p);color:var(--tx)}.btn:disabled{opacity:.4}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}.stat{background:var(--g);border-radius:16px;padding:10px;text-align:center}.stat b{font-size:26px;display:block}
+.bar{height:14px;border-radius:9px;background:var(--bd);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);transition:width .6s}
+.line{padding:6px 10px;margin:6px 0;border-radius:12px;background:var(--bg);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.hid{display:none}.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.1;margin:0 3px}.fr i{font-style:normal;padding:0 3px}.fr i:first-child{border-bottom:2px solid currentColor}
+.slot{min-width:54px;height:44px;border:2px dashed var(--ac);border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:var(--bg)}.slot.bad{border-color:var(--no);background:#fee2e233}.slot.good{border-color:var(--ok);border-style:solid}
+.chip{min-width:46px;height:40px;padding:0 10px;border-radius:12px;background:var(--y);border:2px solid #e9c46a;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:19px;cursor:grab;touch-action:none;user-select:none;margin:3px}.chip.sel{outline:3px solid var(--ac)}.chip.ghost{position:fixed;z-index:99;pointer-events:none;transform:translate(-50%,-50%);opacity:.9}
+#bank{min-height:64px;border-radius:16px;background:var(--p);padding:6px;display:flex;flex-wrap:wrap}
+.grid{display:flex;flex-wrap:wrap;gap:5px}.grid button{width:36px;height:36px;border-radius:10px;border:2px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;cursor:pointer;padding:0}.grid .full{background:var(--ok);color:#fff}.grid .part{background:#fbbf24}.grid .cur{outline:3px solid var(--ac)}
+.msg{border-radius:14px;padding:10px;margin:8px 0}.msg.ok{background:var(--g);animation:pop .5s}.msg.no{background:#fee2e2;color:#7f1d1d}@keyframes pop{50%{transform:scale(1.05)}}
+footer{text-align:center;padding:26px 10px;margin-top:20px;background:var(--p);border-radius:24px 24px 0 0}footer b{font-size:20px;letter-spacing:1px}
+.hero{background:linear-gradient(135deg,#e0f2fe,#ede9fe 55%,#d1fae5);position:relative;overflow:hidden}.fl{position:absolute;font-size:28px;animation:bob 3s infinite}.bub{background:#fff;border:2px solid var(--bd);border-radius:18px;padding:8px 12px;box-shadow:0 3px 0 var(--bd)}.mr{display:flex;align-items:center;gap:8px;margin:8px 0}.card{border:2px solid #0000000f;box-shadow:0 4px 0 #0000000f}.wr{display:grid;grid-template-columns:1fr auto 90px;gap:8px;align-items:center;color:#dc2626;padding:3px 0}.st{border-left:5px solid var(--ac);padding:6px 10px;margin:8px 0;background:#fff;border-radius:10px;animation:in .4s}.st.hid{display:none}.st .tt{font-weight:700;color:var(--ac)}.ans{color:#dc2626;font-weight:700}nav{background:linear-gradient(90deg,#e0f2fe,#ede9fe,#d1fae5)}h2{color:var(--ac)}.sw{overflow-x:auto;border-radius:14px}.sh{border-collapse:collapse;width:100%;min-width:480px;table-layout:fixed;color:#b91c1c;font-size:17px}.sh td,.sh th{padding:8px 4px;border-bottom:2px dotted #c4b5fd;text-align:center;vertical-align:bottom}.sh .l{background:#e0f2fe}.sh .r{background:#fef9c3}.sh .v{border-left:3px dashed #dc2626}.sh th{color:#334;font-size:14px}.sh .n{font-weight:700}.sh .ansrow{background:#fee2e2;font-weight:700;text-align:left;padding:10px}.cv{position:relative;display:inline-block;margin:12px 2px 0}.cv s{text-decoration-color:#111;text-decoration-thickness:2px;color:#111}.cv em{position:absolute;top:-15px;left:50%;transform:translateX(-50%);font-style:normal;font-size:13px;color:#2563eb;font-weight:700}.fr i:last-child .cv em{top:auto;bottom:-15px}.fr i:last-child .cv{margin:0 2px 12px}.note{background:#fff;border-radius:12px;border-left:5px solid var(--ac);padding:6px 10px;margin:6px 0;animation:in .4s}u.gv{text-decoration:underline dashed #dc2626;text-underline-offset:6px}mark{background:#bbf7d0;border-radius:12px;padding:2px 8px}
+.btn{background:linear-gradient(135deg,#a78bfa,#818cf8);border-radius:99px;box-shadow:0 4px 0 #6d5fd0;font-weight:700;transition:.15s;padding:10px 20px}.btn.l{background:linear-gradient(135deg,#fde68a,#fbcfe8);color:#4a2d4a;box-shadow:0 4px 0 #e9b6cc}.btn:hover{transform:translateY(-2px) rotate(-1deg)}.btn:active{transform:translateY(3px);box-shadow:none}
+nav button{font-weight:700;box-shadow:0 3px 0 #0002;transition:.15s;font-size:16px;padding:9px 16px}nav button:nth-child(1){background:#fde68a}nav button:nth-child(2){background:#bfdbfe}nav button:nth-child(3){background:#fbcfe8}nav button:nth-child(4){background:#bbf7d0}nav button:nth-child(5){background:#ddd6fe}nav button:hover{transform:translateY(-2px)}nav button.on{background:linear-gradient(135deg,#a78bfa,#f472b6);color:#fff;box-shadow:0 3px 0 #8b5cf6;transform:scale(1.07)}
+.tg{cursor:pointer;display:inline-block;background:#fff;border-radius:99px;padding:4px 16px;box-shadow:0 3px 0 #0002;margin:0 0 8px;transition:.15s}.tg:hover{transform:scale(1.04)}.tg::after{content:" ▾"}.cl .tg::after{content:" ▸"}.cl>div{display:none}.grid button{border-radius:50%;font-weight:700;box-shadow:0 2px 0 #0002}.grid .full::after{content:"⭐";font-size:9px;position:absolute;margin:-12px 0 0 8px}.sh.pr{color:var(--tx);table-layout:auto;min-width:0}.sh.pr td,.sh.pr th{text-align:left;vertical-align:middle}.sh.pr .l{width:36%}body{background-color:#fff;background-image:linear-gradient(#e3e8f7 1px,transparent 1px),linear-gradient(90deg,#e3e8f7 1px,transparent 1px);background-size:26px 26px}</style></head><body>
+<nav id="nav"></nav><main>
+<section id="s0"></section>
+<section id="s1"></section>
+<section id="s2"></section>
+<section id="s3"></section>
+<section id="s4"></section>
+</main>
+<footer><b>✨ ACE ACADEMY BY.Kru Newt ✨</b><div>Math Learning Platform | Learn • Practice • Improve</div></footer>
+<script>
+const $=s=>document.querySelector(s),T=["🏠 หน้าแรก","📖 เรียนรู้","✏️ ตัวอย่าง","🎯 แบบฝึกหัด","📊 สรุปผล"];
+const fr=(n,d)=>`<span class="fr"><i>${n}</i><i>${d}</i></span>`;
+const C=[["ขนม","ห่อ","ราคา","บาท","ต้องจ่ายเงินกี่บาท"],["ดินสอ","แท่ง","ราคา","บาท","ต้องจ่ายเงินกี่บาท"],["ข้าวสาร","กิโลกรัม","หุงได้","มื้อ","จะหุงได้กี่มื้อ"],["สี","กระป๋อง","ทาผนังได้","ตารางเมตร","จะทาผนังได้กี่ตารางเมตร"],["น้ำมัน","ลิตร","แล่นได้","กิโลเมตร","จะแล่นได้กี่กิโลเมตร"],["แปลงผัก","แปลง","ปลูกคะน้าได้","ต้น","จะปลูกคะน้าได้กี่ต้น"],["ส้ม","ถุง","มี","ผล","จะมีส้มกี่ผล"],["ผ้า","เมตร","ตัดเสื้อได้","ตัว","จะตัดเสื้อได้กี่ตัว"],["อาหารสุนัข","กิโลกรัม","เลี้ยงสุนัขได้","วัน","จะเลี้ยงสุนัขได้กี่วัน"],["สมุด","เล่ม","ราคา","บาท","ต้องจ่ายเงินกี่บาท"]];
+function txt(q){const c=q.c;return `${c[0]} ${q.a} ${c[1]} ${c[2]} ${q.b} ${c[3]} ถ้ามี${c[0]} ${q.n} ${c[1]} ${c[4]}`}
+function mk(i){const lv=i<15?1:i<35?2:3;let a,v,n;
+ if(lv==1){a=2+i%5;v=2+(i*3)%8;n=a+1+i%6}
+ else if(lv==2){a=4+(i*5)%9;v=3+(i*7)%23;n=a+2+(i*3)%18}
+ else{a=6+(i*7)%20;v=5+(i*11)%56;n=a+5+(i*13)%90}
+ return{lv,c:C[i%10],a,v,n,b:a*v,ans:n*v}}
+const Q=[...Array(50)].map((_,i)=>mk(i));
+// verify
+Q.forEach(q=>{if(q.b/q.a!=q.v||q.n*q.v!=q.ans||q.n==q.a)throw 1});
+const EX=[{c:C[0],a:4,b:24,n:10},{c:C[6],a:8,b:40,n:6},{c:C[7],a:8,b:6,n:100},{c:C[2],a:15,b:6,n:20},{c:C[4],a:2,b:25,n:40}];
+let S={r:{},cur:0};try{S=JSON.parse(localStorage.getItem("ptsv5"))||S}catch(e){}
+const save=()=>{try{localStorage.setItem("ptsv5",JSON.stringify(S))}catch(e){}};
+function go(i){document.querySelectorAll("section").forEach((s,j)=>s.classList.toggle("on",i==j));document.querySelectorAll("nav button").forEach((b,j)=>b.classList.toggle("on",i==j));[home,0,0,prac,rep][i]&&[home,0,0,prac,rep][i]();scrollTo(0,0)}
+$("#nav").innerHTML=T.map((t,i)=>`<button onclick="go(${i})">${t}</button>`).join("");
+const stat=()=>{const d=Object.keys(S.r).length,sc=Object.values(S.r).reduce((x,r)=>x+r.s,0);return{d,sc,pc:Math.round(sc/3)}};
+function home(){const t=stat();$("#s0").innerHTML=`<div class="card p" style="text-align:center"><div class="big">🧮</div><h1>บทที่ 4 บัญญัติไตรยางศ์</h1><p>เรียนรู้การแก้โจทย์ปัญหาบัญญัติไตรยางศ์ ผ่านตัวอย่างและกิจกรรมฝึกทักษะที่เข้าใจง่าย</p><button class="btn" onclick="go(1)">📖 เริ่มเรียน</button><button class="btn l" onclick="go(3)">🎯 ไปที่แบบฝึกหัด</button></div>
+<div class="card"><h3>ความก้าวหน้าของฉัน</h3><div class="stats"><div class="stat">✅<b>${t.d}/50</b>ข้อที่ทำแล้ว</div><div class="stat">⭐<b>${t.sc}/300</b>คะแนนสะสม</div><div class="stat">🏆<b>${t.pc}%</b>ความสำเร็จ</div></div><div class="bar" style="margin-top:10px"><i style="width:${t.pc}%"></i></div></div>
+<div class="card y"><h3>3 บรรทัดนี้คือหัวใจ 💡</h3>บรรทัด 1 เขียนสิ่งที่โจทย์ให้ → บรรทัด 2 เทียบเป็น 1 หน่วย → บรรทัด 3 หาจำนวนที่ต้องการ</div>`}
+// Learn
+$("#s1").innerHTML=`<h2>📖 เรียนรู้เนื้อหา</h2>
+<div class="card"><h3>1) บัญญัติไตรยางศ์คืออะไร</h3>คือโจทย์การคูณและการหารที่เกี่ยวกับปริมาณของสิ่ง 2 สิ่ง โจทย์บอกมา 3 จำนวน (สิ่งเดียวกัน 2 จำนวน อีกสิ่งหนึ่ง 1 จำนวน) แล้วให้หาอีก 1 จำนวน เช่น "ขนม 4 ห่อ ราคา 24 บาท ซื้อ 10 ห่อ จ่ายเท่าใด" 🍬</div>
+<div class="card p"><h3>2) สิ่งที่โจทย์กำหนดให้</h3>อ่านโจทย์แล้วหาว่ามีอะไรบอกมาแล้ว เช่น ขนม 4 ห่อ ราคา 24 บาท</div>
+<div class="card g"><h3>3) สิ่งที่โจทย์ต้องการหา</h3>ดูคำถามท้ายโจทย์ เช่น ซื้อขนม 10 ห่อ ต้องจ่ายเงินกี่บาท → ต้องการหา "จำนวนเงิน" จึงเขียนจำนวนเงินไว้ <b>ทางขวา</b></div>
+<div class="card y"><h3>4) เขียนความสัมพันธ์ของ 2 สิ่ง</h3><div class="line">ขนม 4 ห่อ ราคา 24 บาท</div>จำนวนของสิ่งที่ต้องการหาอยู่ทางขวาเสมอ</div>
+<div class="card"><h3>5) วิธีทำ 3 บรรทัด</h3>
+<div class="line">① เขียนความสัมพันธ์: ขนม 4 ห่อ ราคา 24 บาท</div>
+<div class="line">② เทียบกับ 1 หน่วย: ขนม 1 ห่อ ราคา 24 ÷ 4 = 6 บาท</div>
+<div class="line">③ หาตามที่โจทย์ต้องการ: ขนม 10 ห่อ ราคา 10 × 6 = 60 บาท</div>
+<b>ทำไมหาร?</b> เพราะ 24 บาทเป็นราคาของขนม 4 ห่อ แบ่งเป็น 4 ส่วนเท่า ๆ กัน จะได้ราคา 1 ห่อ<br><b>ทำไมคูณ?</b> เพราะ 10 ห่อ คือ 10 เท่าของ 1 ห่อ ราคาจึงเพิ่มขึ้นครั้งละ 6 บาท
+</div>
+<div class="card p"><h3>6) ตรวจสอบความสมเหตุสมผล</h3>ขนม 4 ห่อ 24 บาท → 8 ห่อ 48 บาท → 12 ห่อ 72 บาท<br>ซื้อ 10 ห่อ ต้องจ่ายมากกว่า 48 แต่น้อยกว่า 72 บาท ดังนั้น 60 บาท สมเหตุสมผล ✅</div>
+<button class="btn" onclick="go(2)">ไปดูตัวอย่าง →</button>`;
+// Examples
+function ex(i){const e=EX[i],c=e.c,v=e.b%e.a?fr(e.b,e.a):e.b/e.a,vv=e.b%e.a?fr(e.b,e.a):e.b/e.a,ans=e.n*e.b/e.a,cmp=e.n<e.a?"น้อยกว่า":"มากกว่า";
+ const L=(k,t)=>`<div class="line hid" data-k="${k}">${t}</div>`;
+ return `<div class="card"><h3>ตัวอย่างที่ ${i+1}</h3><b>${txt(e)}</b>
+ <div class="line">📌 โจทย์ให้: ${c[0]} ${e.a} ${c[1]} ${c[2]} ${e.b} ${c[3]}</div><div class="line">❓ โจทย์ถาม: ${c[0]} ${e.n} ${c[1]} ${c[4].replace("ต้องจ่ายเงิน","")} (${c[3]} อยู่ทางขวา)</div>
+ <button class="btn l" onclick="sh(this,1)">บรรทัดที่ 1</button><button class="btn l" onclick="sh(this,2)">บรรทัดที่ 2</button><button class="btn l" onclick="sh(this,3)">บรรทัดที่ 3</button><button class="btn l" onclick="sh(this,4)">วิธีคำนวณ</button><button class="btn l" onclick="sh(this,5)">คำตอบ</button>
+ ${L(1,`① ${c[0]} ${e.a} ${c[1]} ${c[2]} ${e.b} ${c[3]}<br>เขียนสิ่งที่โจทย์ให้ โดยให้${c[3]}อยู่ทางขวา`)}
+ ${L(2,`② ${c[0]} 1 ${c[1]} ${c[2]} ${e.b} ÷ ${e.a} = ${vv} ${c[3]}<br>หาร เพราะแบ่ง ${e.b} ${c[3]} เท่า ๆ กันตามจำนวน ${e.a} ${c[1]}`)}
+ ${L(3,`③ ${c[0]} ${e.n} ${c[1]} ${c[2]} ${e.n} × ${v} = ${ans} ${c[3]}<br>คูณ เพราะ ${e.n} ${c[1]} คือ ${e.n} เท่าของ 1 ${c[1]}`)}
+ ${L(4,`🧮 ${e.n} × ${v} = ${ans}`)}
+ ${L(5,`✅ ตอบ ${ans} ${c[3]}<br>ตรวจ: ${e.n} ${c[1]} ${cmp}กว่า ${e.a} ${c[1]} ดังนั้นคำตอบต้อง${cmp}กว่า ${e.b} ${c[3]} → ${ans} ${c[3]} สมเหตุสมผล`)}</div>`}
+function sh(b,k){b.closest(".card").querySelector(`[data-k="${k}"]`).classList.remove("hid")}
+$("#s2").innerHTML=`<h2>✏️ ตัวอย่างพร้อมวิธีทำ</h2><p>กดปุ่มทีละขั้นเพื่อดูวิธีทำ</p>`+EX.map((_,i)=>ex(i)).join("");
+// Practice
+const SL=["A","B","X2","O2","Y2","R2","C","X3","O3","Y3","R3"];
+let P=null,sel=null,att=0,show=0,msg="";
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function start(i){S.cur=i;save();const q=Q[i];const nums=[q.a,q.a,q.b,q.b,q.v,q.v,q.n,q.n,q.ans];const used=new Set(nums);const dec=[q.b+q.a,q.v+1,q.n+q.a,q.ans+q.v,q.b-q.v,q.n*2].filter((x,k,ar)=>x>0&&!used.has(x)&&ar.indexOf(x)==k).slice(0,3);
+ P={i,q,ch:shuf([...nums,...dec,"+","−","×","÷"].map((v,k)=>({id:k,v:String(v)}))),pl:{},res:null,ok:{}};sel=null;att=0;show=0;msg="";draw()}
+function prac(){if(!P)start(S.cur||0);else draw()}
+const val=s=>P.pl[s]==null?null:P.ch[P.pl[s]].v;
+const put=(s,id)=>{for(const k in P.pl)if(P.pl[k]==id)delete P.pl[k];P.pl[s]=id;sel=null};
+const unput=id=>{for(const k in P.pl)if(P.pl[k]==id)delete P.pl[k];sel=null};
+function slot(s){const id=P.pl[s],cl=P.res?(P.res.bad.includes(s)?" bad":" good"):"";return `<span class="slot${cl}" data-slot="${s}">${id==null?"":`<span class="chip" data-id="${id}">${P.ch[id].v}</span>`}</span>`}
+function draw(){const q=P.q,c=q.c,i=P.i,used=Object.values(P.pl);
+ const pre=n=>`${c[0]} ${n} ${c[1]} ${c[2]}`;
+ $("#s3").innerHTML=`<h2>🎯 แบบฝึกหัด ข้อ ${i+1}/50 <small style="font-size:14px">(ระดับ ${["","พื้นฐาน","ปานกลาง","ประยุกต์"][q.lv]})</small></h2>
+ <div class="grid">${Q.map((_,k)=>{const r=S.r[k];return `<button class="${r?(r.s==6?"full":"part"):""} ${k==i?"cur":""}" onclick="start(${k})">${k+1}</button>`}).join("")}</div>
+ <div class="card"><b>${txt(q)}</b>
+ <div class="sw"><table class="sh pr"><tr><th class="l">⬅ ฝั่งซ้าย: ${c[0]} (${c[1]})</th><th class="r v">ฝั่งขวา: ${c[3]} ➡</th></tr><tr><td class="l"><b>①</b> ${c[0]} ${slot("A")} ${c[1]}</td><td class="r v">${c[2]} ${slot("B")} ${c[3]}</td></tr>
+ <tr><td class="l"><b>②</b> ${c[0]} 1 ${c[1]}</td><td class="r v">${c[2]} <span class="fr"><i>${slot("X2")}</i><i>${slot("Y2")}</i></span> ${c[3]}</td></tr>
+ <tr><td class="l"><b>③</b> ${c[0]} ${slot("C")} ${c[1]}</td><td class="r v">${c[2]} = ${slot("X3")} ${slot("O3")} <span class="fr"><i>${slot("N3")}</i><i>${slot("D3")}</i></span> ${c[3]}</td></tr><tr><td class="l"></td><td class="r v">= ${slot("R3")} ${c[3]}</td></tr></table></div></div>
+ <div style="font-size:14px;color:var(--mu)">ลากตัวเลือกไปวางในช่อง (หรือแตะตัวเลือก แล้วแตะช่อง) แตะ/ลากกลับมาที่กล่องเพื่อเปลี่ยนคำตอบ</div>
+ <div id="bank">${P.ch.filter(x=>!used.includes(x.id)).map(x=>`<span class="chip" data-id="${x.id}">${x.v}</span>`).join("")}</div>
+ <div>${msg}</div>
+ <button class="btn" onclick="chk()">✔ ตรวจคำตอบ</button><button class="btn l" onclick="clr()">↺ ล้าง/เริ่มใหม่</button><button class="btn l" onclick="shw()">💡 เฉลย</button>
+ <div>${show?sol(q):""}</div>
+ <button class="btn l" ${i?"":"disabled"} onclick="start(${i-1})">← ก่อนหน้า</button><button class="btn l" ${i<49?"":"disabled"} onclick="start(${i+1})">ถัดไป →</button>`;
+ document.querySelectorAll("#s3 .chip").forEach(e=>{e.onpointerdown=ev=>down(ev,+e.dataset.id);if(e.dataset.id==sel)e.classList.add("sel")});
+ document.querySelectorAll("#s3 [data-slot]").forEach(e=>e.onclick=ev=>{if(ev.target.closest(".chip")||sel==null)return;put(e.dataset.slot,sel);P.res=null;draw()});
+ $("#bank").onclick=ev=>{if(ev.target.closest(".chip")||sel==null)return;unput(sel);draw()}}
+function down(ev,id){ev.preventDefault();const s={x:ev.clientX,y:ev.clientY,m:0},g=ev.currentTarget.cloneNode(true);g.className="chip ghost";
+ const mv=e=>{if(!s.m&&Math.hypot(e.clientX-s.x,e.clientY-s.y)>6){s.m=1;document.body.append(g)}if(s.m){g.style.left=e.clientX+"px";g.style.top=e.clientY+"px"}};
+ const up=e=>{removeEventListener("pointermove",mv);removeEventListener("pointerup",up);g.remove();
+  if(!s.m){sel=sel==id?null:id;document.querySelectorAll("#s3 .chip").forEach(c=>c.classList.toggle("sel",+c.dataset.id==sel));return}
+  const t=document.elementFromPoint(e.clientX,e.clientY),sl=t&&t.closest("[data-slot]");
+  if(sl)put(sl.dataset.slot,id);else if(t&&t.closest("#bank"))unput(id);P.res=null;draw()};
+ addEventListener("pointermove",mv);addEventListener("pointerup",up)}
+function clr(){P.pl={};P.res=null;sel=null;msg="";draw()}
+function chk(){const q=P.q,v=val;const sw=(x,y,a,b)=>v(x)==String(a)&&v(y)==String(b);
+ const E={A:q.a,B:q.b,X2:q.b,O2:"÷",Y2:q.a,R2:q.v,C:q.n,O3:"×",R3:q.ans};
+ if(SL.some(s=>v(s)==null)){msg=`<div class="msg no">ยังเติมไม่ครบทุกช่องนะ ลองดูอีกครั้ง 🙂</div>`;draw();return}
+ const part=[sw("A","B",q.a,q.b),sw("X2","Y2",q.b,q.a),v("O2")=="÷"&&v("R2")==String(q.v),v("C")==String(q.n),v("O3")=="×"&&(sw("X3","Y3",q.n,q.v)||sw("X3","Y3",q.v,q.n)),v("R3")==String(q.ans)];
+ const sc=part.filter(Boolean).length,m={0:["A","B"],1:["X2","Y2"],2:["O2","R2"],3:["C"],4:["X3","O3","Y3"],5:["R3"]},bad=[];part.forEach((p,k)=>{if(!p)bad.push(...m[k])});
+ P.res={bad};att++;const H=["บรรทัดที่ 1: ลองตรวจอีกครั้งว่าโจทย์กำหนดจำนวนอะไรมาให้","บรรทัดที่ 2: ต้องเทียบกับจำนวนทางซ้ายให้เหลือ 1 หน่วย (ปริมาณทางขวา ÷ จำนวนทางซ้าย)","บรรทัดที่ 2: ลองพิจารณาว่าควรใช้การคูณหรือการหาร และตรวจผลลัพธ์อีกครั้ง",`บรรทัดที่ 3: ลองตรวจว่าโจทย์ต้องการกี่${q.c[1]}`,"บรรทัดที่ 3: ลองตรวจเครื่องหมายและตัวเลขที่นำมาคำนวณอีกครั้ง","คำตอบสุดท้ายยังไม่ถูก ลองคำนวณใหม่"];
+ const old=S.r[P.i];if(!old||sc>=old.s)S.r[P.i]={s:sc,p:part.map(Number)};save();
+ msg=sc==6?`<div class="msg ok">🎉 เก่งมาก! ทำถูกต้องแล้ว ได้ 6/6 คะแนน ⭐</div>`:`<div class="msg no"><b>ได้ ${sc}/6 คะแนน</b><br>${part.map((p,k)=>p?"":"❌ "+H[k]).filter(Boolean).join("<br>")}${att>1?"<br>ลองใหม่ หรือกด 💡 เฉลย":""}</div>`;
+ draw()}
+function shw(){show=1;if(!S.r[P.i]){S.r[P.i]={s:0,p:[0,0,0,0,0,0]};save()}draw()}
+function sol(q){const c=q.c;return `<div class="card g"><h3>เฉลย</h3>📌 โจทย์ให้: ${c[0]} ${q.a} ${c[1]} ${c[2]} ${q.b} ${c[3]}<br>❓ ถาม: ${c[0]} ${q.n} ${c[1]} (หา${c[3]} อยู่ทางขวา)
+<div class="line">① ${c[0]} ${q.a} ${c[1]} ${c[2]} ${q.b} ${c[3]}</div><div class="line">② ${c[0]} 1 ${c[1]} ${c[2]} ${q.b} ÷ ${q.a} = ${q.v} ${c[3]} (หาร: แบ่ง ${q.b} เป็น ${q.a} ส่วนเท่ากัน)</div><div class="line">③ ${c[0]} ${q.n} ${c[1]} ${c[2]} ${q.n} × ${q.v} = ${q.ans} ${c[3]} (คูณ: ${q.n} ${c[1]} คือ ${q.n} เท่าของ 1 ${c[1]})</div>
+✅ ตอบ ${q.ans} ${c[3]}<br>ตรวจ: ${q.n} ${c[1]} ${q.n>q.a?"มากกว่า":"น้อยกว่า"} ${q.a} ${c[1]} คำตอบจึงควร${q.n>q.a?"มากกว่า":"น้อยกว่า"} ${q.b} ${c[3]}</div>`}
+// Report
+const PN=["เขียนความสัมพันธ์ (บรรทัด 1)","เทียบเป็น 1 หน่วย (บรรทัด 2)","เลือกเครื่องหมายและคำนวณบรรทัด 2","เขียนจำนวนที่โจทย์ต้องการ (บรรทัด 3)","เครื่องหมายและการคำนวณบรรทัด 3","คำตอบสุดท้าย"];
+function rep(){const t=stat(),R=Object.entries(S.r),full=R.filter(([,r])=>r.s==6).length,wrong=R.filter(([,r])=>r.s<6);
+ const pr=PN.map((_,k)=>R.length?Math.round(R.reduce((x,[,r])=>x+r.p[k],0)/R.length*100):0);
+ const lvl=t.pc>=80?"🌟 เก่งมาก":t.pc>=50?"👍 ดี":t.d?"🌱 กำลังพัฒนา":"ยังไม่เริ่ม";
+ const best=R.length?PN[pr.indexOf(Math.max(...pr))]:"-",rev=R.length?pr.map((p,k)=>p<70?PN[k]:"").filter(Boolean):[];
+ $("#s4").innerHTML=`<h2>📊 สรุปผลการเรียน</h2><div class="stats"><div class="stat"><b>${t.d}</b>ทำแล้ว</div><div class="stat"><b>${full}</b>ถูกเต็ม</div><div class="stat"><b>${wrong.length}</b>ยังไม่เต็ม</div><div class="stat"><b>${t.sc}/300</b>คะแนนรวม</div><div class="stat"><b>${t.pc}%</b>ความสำเร็จ</div></div>
+ <div class="card p"><h3>ระดับความสามารถ: ${lvl}</h3>จุดแข็ง: ${best}<br>ควรทบทวน: ${rev.length?rev.join(", "):"ยังไม่มี 🎉"}</div>
+ <div class="card"><h3>คะแนนแยกตามส่วน</h3>${PN.map((n,k)=>`<div>${n} ${pr[k]}%</div><div class="bar"><i style="width:${pr[k]}%"></i></div>`).join("")}</div>
+ <div class="card y"><h3>ทบทวนข้อที่ยังไม่เต็ม</h3>${wrong.length?wrong.map(([k,r])=>`<button class="btn l" onclick="go(3);start(${k})">ข้อ ${+k+1} (${r.s}/6)</button>`).join(""):"ไม่มี"}</div>
+ <button class="btn l" onclick="if(confirm('ล้างผลทั้งหมด?')){S={r:{},cur:0};save();P=null;rep()}">ล้างผลทั้งหมด</button>`}
+function gcd(x,y){return y?gcd(y,x%y):x}
+function th(s){return String(s).replace(/\d/g,d=>"๐๑๒๓๔๕๖๗๘๙"[d])}
+function em(c){return ({ขนม:"🍬",ดินสอ:"✏️",ข้าวสาร:"🍚",สี:"🎨",น้ำมัน:"⛽",แปลงผัก:"🥬",ส้ม:"🍊",ผ้า:"🧵",อาหารสุนัข:"🐶",สมุด:"📒"})[c[0]]||"⭐"}
+function mon(m,w){w=w||110;const e=m=="t"?'<circle cx="38" cy="58" r="4" fill="#234"/><circle cx="62" cy="58" r="4" fill="#234"/>':'<path d="M33 60q5-9 10 0M57 60q5-9 10 0" stroke="#234" stroke-width="3" fill="none"/>',o=m=="t"?'<path d="M40 78q10-5 20 2" stroke="#234" stroke-width="3" fill="none"/>':'<path d="M36 70q14 24 28 0z" fill="#8b1c3f"/>';return `<svg width="${w}" viewBox="0 0 100 115"><ellipse cx="50" cy="110" rx="28" ry="4" fill="#0001"/><path d="M22 44Q4 22 20 12Q22 32 34 38z" fill="#fff" stroke="#8ec5d6" stroke-width="2"/><path d="M78 44Q96 22 80 12Q78 32 66 38z" fill="#fff" stroke="#8ec5d6" stroke-width="2"/><rect x="18" y="40" width="64" height="66" rx="30" fill="#6cc3d9"/><path d="M28 30Q50 2 72 30z" fill="#f45b5b"/><rect x="24" y="28" width="52" height="8" rx="4" fill="#f45b5b"/>${e}${o}<circle cx="28" cy="68" r="5" fill="#ff9aa2" opacity=".7"/><circle cx="72" cy="68" r="5" fill="#ff9aa2" opacity=".7"/></svg>`}
+function bun(w){return `<svg width="${w||90}" viewBox="0 0 100 120"><ellipse cx="34" cy="26" rx="10" ry="24" fill="#ff8fb8"/><ellipse cx="66" cy="26" rx="10" ry="24" fill="#ff8fb8"/><ellipse cx="34" cy="28" rx="5" ry="15" fill="#ffd1e3"/><ellipse cx="66" cy="28" rx="5" ry="15" fill="#ffd1e3"/><ellipse cx="50" cy="94" rx="30" ry="24" fill="#ffc2d9"/><circle cx="50" cy="62" r="28" fill="#ffc2d9"/><circle cx="40" cy="60" r="4" fill="#243"/><circle cx="60" cy="60" r="4" fill="#243"/><ellipse cx="50" cy="68" rx="5" ry="3.5" fill="#d6336c"/><circle cx="32" cy="70" r="5" fill="#ff8fb8" opacity=".6"/><circle cx="68" cy="70" r="5" fill="#ff8fb8" opacity=".6"/><rect x="34" y="88" width="32" height="22" rx="3" fill="#fbbf24"/><rect x="42" y="88" width="24" height="22" rx="3" fill="#e5e7eb"/></svg>`}
+function steps(q){const c=q.c,a=q.a,b=q.b,n=q.n,g=gcd(b,a),rb=b/g,ra=a/g,ans=n*b/a,rv=ra>1?fr(rb,ra):rb,nb=n*b,g3=gcd(nb,a),u=c[1],r=c[3];
+const wr=(l,m,t)=>`<div class="wr"><span>${l}</span><span>${m}</span><span>${t}</span></div>`;
+const R=(t,s,body)=>`<div class="st hid"><div class="tt">${t}</div>${body}${s?`<div style="color:var(--mu);font-size:15px">💬 ${s}</div>`:""}</div>`;
+const row=(x,y)=>wr(`${c[0]} ${x} ${u} ${c[2]}`,y,r);
+let chk;if(n%a==0)chk=`${n} ${u} เป็น ${n/a} เท่าของ ${a} ${u}<br>ดังนั้นคำตอบต้องเป็น ${n/a} เท่าของ ${b} ${r} คือ ${n/a} × ${b} = ${ans} ${r}`;else if(n>a){const k=Math.floor(n/a);chk=`เพราะ ${c[0]} ${k*a} ${u} ${c[2]} ${k*b} ${r}<br>${c[0]} ${(k+1)*a} ${u} ${c[2]} ${(k+1)*b} ${r}<br>ดังนั้น ${c[0]} ${n} ${u} ต้อง${c[2]}มากกว่า ${k*b} ${r} แต่น้อยกว่า ${(k+1)*b} ${r}`}else if(a%2==0&&n>a/2)chk=`เพราะ ${c[0]} ${a} ${u} ${c[2]} ${b} ${r}<br>${c[0]} ${a/2} ${u} ${c[2]} ${b} ÷ 2 = ${b/2} ${r}<br>ดังนั้น ${c[0]} ${n} ${u} ต้องน้อยกว่า ${b} ${r} แต่มากกว่า ${b/2} ${r}`;else chk=`${n} ${u} น้อยกว่า ${a} ${u} คำตอบจึงต้องน้อยกว่า ${b} ${r}`;
+const B=[R("ขั้นที่ 1 สิ่งที่โจทย์กำหนดให้ และสิ่งที่โจทย์ถาม","สิ่งที่ต้องการหาไว้ทางขวาเสมอ",`<b>สิ่งที่โจทย์บอก</b> ${c[0]} ${a} ${u} ${c[2]} ${b} ${r}<br><b>สิ่งที่โจทย์ถาม</b> ${c[0]} ${n} ${u} ${c[2]}กี่${r} → ${r}จึงอยู่ทางขวา`),
+R("บรรทัดที่ 1 เขียนความสัมพันธ์","เขียนตามที่โจทย์กำหนด โดยให้สิ่งที่ต้องการหาอยู่ทางขวา",`<span class="ans">วิธีทำ</span>`+row(a,b)),
+R("บรรทัดที่ 2 เทียบกับ 1 หน่วย",`ต้องหารเพราะ ${b} ${r} เป็นของ ${a} ${u} แบ่งเป็น ${a} ส่วนเท่า ๆ กัน จะได้ของ 1 ${u}`,row(1,`${b} ÷ ${a} = ${fr(b,a)}`)),
+R("ย่อเศษส่วนของบรรทัดที่ 2",g>1?`หาตัวหารร่วมมากของ ${b} และ ${a} คือ ${g}`:`${b} และ ${a} ไม่มีตัวประกอบร่วมอื่น นอกจาก 1`,g>1?`${fr(b,a)} = ${fr(b+" ÷ "+g,a+" ÷ "+g)} = ${rv} ${r}`:`${fr(b,a)} ย่อไม่ได้อีกแล้ว`),
+R("บรรทัดที่ 3 หาตามที่โจทย์ต้องการ",`ต้องคูณเพราะ ${n} ${u} เป็น ${n} เท่าของ 1 ${u} ${r}จึงเพิ่มขึ้นทีละเท่า ๆ กัน`,row(n,`${n} × ${fr(b,a)}`)),
+R("คำนวณและตัดทอนเศษส่วน","คูณจำนวนเต็มกับตัวเศษ แล้วตัดทอนตัวเศษและตัวส่วนด้วยตัวหารร่วม",`${n} × ${fr(b,a)} = ${fr(n+" × "+b,a)} = ${fr(nb,a)}<br>= ${fr(nb+" ÷ "+g3,a+" ÷ "+g3)} = <b>${ans}</b>`),
+R("สรุปคำตอบ","",`ดังนั้น ${c[0]} ${n} ${u} ${c[2]} ${ans} ${r}<br><span class="ans">ตอบ ${th(ans)} ${r}</span>`),
+R("ตรวจสอบความสมเหตุสมผล","",`<b>${ans} ${r} เป็นคำตอบที่สมเหตุสมผล</b><br>${chk}`)];
+return `<div class="steps">${B.join("")}<div class="cnt" style="color:var(--mu);font-size:14px">แสดงแล้ว 0/${B.length} ขั้น</div><button class="btn" onclick="nx(this)">▶ แสดงขั้นต่อไป</button><button class="btn l" onclick="nx(this,1)">แสดงทั้งหมด</button></div>`}
+function nx(b,all){const s=b.closest(".steps"),h=[...s.querySelectorAll(".st.hid")];(all?h:h.slice(0,1)).forEach(e=>e.classList.remove("hid"));const t=s.querySelectorAll(".st").length,l=s.querySelectorAll(".st.hid").length;s.querySelectorAll("button").forEach(x=>x.disabled=!l);s.querySelector(".cnt").textContent=`แสดงแล้ว ${t-l}/${t} ขั้น`}
+function ex(i){const e=EX[i];return `<div class="card"><h3>ตัวอย่างที่ ${i+1} ${em(e.c)}</h3><b>${txt(e)}</b>${steps(e)}</div>`}
+function sol(q){return `<div class="card g"><h3>📝 เฉลยละเอียดทีละขั้น</h3>${steps(q)}</div>`}
+$("#s2").innerHTML=`<h2>✏️ ตัวอย่างพร้อมวิธีทำ</h2><div class="mr">${mon("h",90)}<div class="bub">กด “แสดงขั้นต่อไป” เพื่อดูวิธีทำทีละขั้น!</div></div>`+(EX.unshift({c:C[1],a:6,b:15,n:24}),EX.map((_,i)=>ex(i))).join("");
+$("#s1").insertAdjacentHTML("afterbegin",`<div class="mr">${bun(90)}<div class="bub">มาเรียนบัญญัติไตรยางศ์ด้วยกันนะ! 📖</div></div>`);
+const _d=draw;draw=function(){_d();const q=P.q,ok=P.res&&!P.res.bad.length,tx=!P.res?"ลองเติมวิธีทำ 3 บรรทัดนะ!":ok?"เก่งมาก! 🎉":"ลองใหม่อีกนิด สู้ ๆ!";$("#s3 .grid").insertAdjacentHTML("afterend",`<div class="mr">${mon(P.res&&!ok?"t":"h",80)}<div class="bub">${tx}</div></div>`);$("#s3 .card").insertAdjacentHTML("afterbegin",`<span style="font-size:42px">${em(q.c)}</span> `)};
+const _h=home;home=function(){_h();const c=$("#s0 .card");c.classList.add("hero");c.querySelector(".big").outerHTML=`<div class="mr" style="justify-content:center">${mon("h",120)}${bun(100)}</div>`;c.insertAdjacentHTML("beforeend",'<span class="fl" style="left:5%;top:8%">⭐</span><span class="fl" style="right:6%;top:12%;animation-delay:.7s">☁️</span><span class="fl" style="left:10%;bottom:8%;animation-delay:1.2s">🍬</span><span class="fl" style="right:8%;bottom:10%;animation-delay:.4s">🧮</span>')};
+function steps(q){const c=q.c,a=q.a,b=q.b,n=q.n,u=c[1],r=c[3],ans=n*b/a;let N=[n,b],D=a;const ev=[];for(let j=0;j<2;j++){const g=gcd(N[j],D);if(g>1){ev.push(`${N[j]} และ ${D} หารด้วย ${g} ลงตัว ได้ ${N[j]/g} และ ${D/g}`);N[j]/=g;D/=g}}
+const cv=(o,v)=>o==v?o:`<span class="cv"><s>${o}</s><em>${v}</em></span>`;
+const T=(l,nm,vb,ct,u2)=>`<td class="l">${l}</td><td class="l n">${nm}</td><td class="l">${u}</td><td class="r v">${vb}</td><td class="r n">${ct}</td><td class="r">${u2}</td>`;
+const E=(s,ct,u2)=>`<tr class="hid" data-s="${s}"><td class="l" colspan="3"></td><td class="r v"></td><td class="r n" colspan="2" style="text-align:left">${ct} ${u2||""}</td></tr>`;
+const M=(s,h)=>`<div class="note hid" data-s="${s}">${h}</div>`;
+let chk;if(n%a==0)chk=`${n} ${u} เป็น ${n/a} เท่าของ ${a} ${u} ดังนั้นคำตอบเป็น ${n/a} เท่าของ ${b} ${r} คือ ${ans} ${r}`;else if(n>a){const k=Math.floor(n/a);chk=`${c[0]} ${k*a} ${u} ${c[2]} ${k*b} ${r}<br>${c[0]} ${(k+1)*a} ${u} ${c[2]} ${(k+1)*b} ${r}<br>ดังนั้น ${n} ${u} ต้องมากกว่า ${k*b} แต่น้อยกว่า ${(k+1)*b} ${r}`}else if(a%2==0&&n>a/2)chk=`${c[0]} ${a} ${u} ${c[2]} ${b} ${r}<br>${c[0]} ${a/2} ${u} ${c[2]} ${b} ÷ 2 = ${b/2} ${r}<br>ดังนั้น ${n} ${u} ต้องน้อยกว่า ${b} แต่มากกว่า ${b/2} ${r}`;else chk=`${n} ${u} น้อยกว่า ${a} ${u} คำตอบจึงน้อยกว่า ${b} ${r}`;
+return `<div class="steps"><div class="note" style="color:var(--tx)">${c[0]} <u class="gv">${a} ${u}</u> ${c[2]} <u class="gv">${b} ${r}</u> ถ้ามี${c[0]} <u class="gv">${n} ${u}</u> <mark>${c[4]}</mark></div>
+${M(0,`📌 <b>โจทย์บอก</b> ${c[0]} ${a} ${u} ${c[2]} ${b} ${r}<br>❓ <b>โจทย์ถาม</b> ${c[2]}กี่${r} → ${r} จึงอยู่ <b>ฝั่งขวา</b> และ${u} อยู่ <b>ฝั่งซ้าย</b>`)}
+<div class="sw"><table class="sh"><colgroup><col style="width:18%"><col style="width:10%"><col style="width:12%"><col style="width:16%"><col style="width:26%"><col style="width:18%"></colgroup><tr><th colspan="3" class="l">⬅ ฝั่งซ้าย: ${c[0]} (${u})</th><th class="r v"></th><th colspan="2" class="r">ฝั่งขวา: ${r} ➡</th></tr>
+<tr class="hid" data-s="1">${T(c[0],a,c[2],b,r)}</tr>
+<tr class="hid" data-s="2">${T(c[0],1,c[2],fr(b,a),r)}</tr>
+<tr class="hid" data-s="3">${T(c[0],n,c[2],`= ${n} × ${fr(b,a)}`,r)}</tr>
+${E(4,`= ${cv(n,N[0])} × ${fr(cv(b,N[1]),cv(a,D))}`)}
+${E(5,`= ${N[0]} × ${N[1]}`)}${E(5,`= ${ans}`,r)}
+<tr class="hid" data-s="6"><td colspan="6" class="ansrow">ตอบ ${c[0]} ${n} ${u} ${c[2]} ${ans} ${r}</td></tr></table></div>
+${M(1,`<b>บรรทัดที่ 1</b> เขียนตามโจทย์ ฝั่งซ้ายคือจำนวน${u} ฝั่งขวาคือ${r} (สิ่งที่ต้องการหาอยู่ทางขวา)`)}
+${M(2,`<b>บรรทัดที่ 2</b> เทียบ 1 ${u}: นำ ${b} ÷ ${a} ได้ ${fr(b,a)} 👉 จำนวนฝั่งซ้าย (${a}) ลงมาเป็นตัวส่วน<br>หาร เพราะแบ่ง ${b} ${r} เป็น ${a} ส่วนเท่า ๆ กัน`)}
+${M(3,`<b>บรรทัดที่ 3</b> ${n} ${u} คือ ${n} เท่าของ 1 ${u} จึงใช้การ <b>คูณ</b> ${n} กับ ${fr(b,a)}`)}
+${M(4,`<b>ตัดทอน</b> ตัวเศษกับตัวส่วนที่หารด้วยจำนวนเดียวกันได้<br>${ev.join("<br>")}`)}
+${M(5,`<b>คำนวณ</b> คูณตัวเลขที่เหลือ ${N[0]} × ${N[1]} = ${ans}`)}
+${M(6,`<b>สรุป</b> ดังนั้น ${c[0]} ${n} ${u} ${c[2]} ${ans} ${r}`)}
+${M(7,`<b>ตรวจสอบ</b> ${ans} ${r} เป็นคำตอบที่สมเหตุสมผล<br>${chk}`)}
+<div class="cnt" style="color:var(--mu);font-size:14px">แสดงแล้ว 0/8 ขั้น</div><button class="btn l" data-b disabled onclick="bk(this)">⬅ ย้อนกลับ</button><button class="btn" data-f onclick="nx(this)">👉 ขั้นต่อไป</button><button class="btn l" data-f onclick="nx(this,1)">✨ ดูทั้งหมด</button><button class="btn l" onclick="rs(this)">🔄 เริ่มใหม่</button></div>`}
+function nx(b,all){const s=b.closest(".steps"),h=[...s.querySelectorAll(".hid")];if(h.length){const k=h[0].dataset.s;h.filter(e=>all||e.dataset.s==k).forEach(e=>e.classList.remove("hid"))}const l=new Set([...s.querySelectorAll(".hid")].map(e=>e.dataset.s)).size;s.querySelectorAll("button").forEach(x=>x.disabled=!l);s.querySelector(".cnt").textContent=`แสดงแล้ว ${8-l}/8 ขั้น`}
+document.querySelectorAll("#s1 .card").forEach(c=>{const h=c.querySelector("h3");if(h){h.className="tg";const d=document.createElement("div");while(h.nextSibling)d.append(h.nextSibling);c.append(d);h.onclick=()=>c.classList.toggle("cl")}});
+function ap(b,k){const s=b.closest(".steps");s.dataset.k=k;s.querySelectorAll("[data-s]").forEach(e=>e.classList.toggle("hid",+e.dataset.s>=k));s.querySelector(".cnt").textContent=`แสดงแล้ว ${k}/8 ขั้น`;s.querySelectorAll("[data-f]").forEach(x=>x.disabled=k>=8);s.querySelector("[data-b]").disabled=k<=0}
+function nx(b,all){const k=+(b.closest(".steps").dataset.k||0);ap(b,all?8:Math.min(8,k+1))}
+function bk(b){ap(b,Math.max(0,+(b.closest(".steps").dataset.k||0)-1))}
+function rs(b){ap(b,0)}
+PN.splice(0,6,"เขียนความสัมพันธ์ (บรรทัด 1)","เทียบเป็น 1 หน่วยเป็นเศษส่วน (บรรทัด 2)","เขียนจำนวนที่โจทย์ต้องการ (บรรทัด 3)","เลือกเครื่องหมายคูณ (บรรทัด 3)","นำเศษส่วนมาคูณ (บรรทัด 3)","คำตอบสุดท้าย");
+function start(i){S.cur=i;save();const q=Q[i],nums=[q.a,q.a,q.a,q.b,q.b,q.b,q.n,q.n,q.ans],used=new Set(nums),dec=[q.v,q.b+q.a,q.n+q.a,q.ans+q.v,q.b-q.v].filter((x,k,ar)=>x>0&&!used.has(x)&&ar.indexOf(x)==k).slice(0,3);P={i,q,ch:shuf([...nums,...dec,"+","−","×"].map((v,k)=>({id:k,v:String(v)}))),pl:{},res:null,ok:{}};sel=null;att=0;show=0;msg="";draw()}
+function chk(){const q=P.q,v=val,e=x=>String(x);
+if(["A","B","X2","Y2","C","X3","O3","N3","D3","R3"].some(s=>v(s)==null)){msg=`<div class="msg no">ยังเติมไม่ครบทุกช่องนะ ลองดูอีกครั้ง 🙂</div>`;draw();return}
+const part=[v("A")==e(q.a)&&v("B")==e(q.b),v("X2")==e(q.b)&&v("Y2")==e(q.a),v("C")==e(q.n)&&v("X3")==e(q.n),v("O3")=="×",v("N3")==e(q.b)&&v("D3")==e(q.a),v("R3")==e(q.ans)];
+const sc=part.filter(Boolean).length,m=[["A","B"],["X2","Y2"],["C","X3"],["O3"],["N3","D3"],["R3"]],bad=[];part.forEach((p,k)=>{if(!p)bad.push(...m[k])});
+P.res={bad};att++;const H=["บรรทัดที่ 1: ลองตรวจอีกครั้งว่าโจทย์กำหนดจำนวนอะไรมาให้","บรรทัดที่ 2: เทียบกับ 1 หน่วยเป็นเศษส่วน ตัวเศษคือปริมาณฝั่งขวา ตัวส่วนคือจำนวนฝั่งซ้าย",`บรรทัดที่ 3: ลองตรวจว่าโจทย์ต้องการกี่${q.c[1]}`,"บรรทัดที่ 3: ลองพิจารณาว่าควรใช้การคูณหรือการหาร","บรรทัดที่ 3: นำเศษส่วนจากบรรทัดที่ 2 มาคูณ ลองตรวจตัวเศษและตัวส่วนอีกครั้ง","คำตอบสุดท้ายยังไม่ถูก ลองตัดทอนและคำนวณใหม่"];
+const old=S.r[P.i];if(!old||sc>=old.s)S.r[P.i]={s:sc,p:part.map(Number)};save();
+msg=sc==6?`<div class="msg ok">🎉 เก่งมาก! ทำถูกต้องแล้ว ได้ 6/6 คะแนน ⭐</div>`:`<div class="msg no"><b>ได้ ${sc}/6 คะแนน</b><br>${part.map((p,k)=>p?"":"❌ "+H[k]).filter(Boolean).join("<br>")}${att>1?"<br>ลองใหม่ หรือกด 💡 เฉลย":""}</div>`;draw()}
+var DR=null;
+function endDr(){if(DR){DR.g.remove();removeEventListener("pointermove",DR.mv);removeEventListener("pointerup",DR.up);removeEventListener("pointercancel",DR.cn);DR=null}}
+function down(ev,id){if(ev.button>0||ev.isPrimary===false)return;ev.preventDefault();endDr();const pid=ev.pointerId,s={x:ev.clientX,y:ev.clientY,m:0},src=ev.currentTarget,g=src.cloneNode(true);g.className="chip ghost";g.removeAttribute("data-id");
+ const mv=e=>{if(e.pointerId!==pid)return;if(!s.m&&Math.hypot(e.clientX-s.x,e.clientY-s.y)>8){s.m=1;document.body.append(g)}if(s.m){g.style.left=e.clientX+"px";g.style.top=e.clientY+"px"}};
+ const up=e=>{if(e.pointerId!==pid)return;const m=s.m;endDr();
+  if(!m){const se=src.closest("[data-slot]");if(sel!=null&&sel!==id&&se){put(se.dataset.slot,sel);P.res=null;draw();return}sel=sel===id?null:id;document.querySelectorAll("#s3 .chip").forEach(c=>c.classList.toggle("sel",+c.dataset.id===sel));return}
+  const t=document.elementFromPoint(e.clientX,e.clientY),sl=t&&t.closest("[data-slot]");
+  if(sl)put(sl.dataset.slot,id);else if(t&&t.closest("#bank"))unput(id);else sel=null;P.res=null;draw()};
+ const cn=e=>{if(e.pointerId===pid)endDr()};
+ DR={g,mv,up,cn};addEventListener("pointermove",mv);addEventListener("pointerup",up);addEventListener("pointercancel",cn)}
+function start(i){S.cur=i;save();const q=Q[i],nums=[q.a,q.a,q.a,q.b,q.b,q.b,q.n,q.n,q.ans],used=new Set(nums),dec=[q.v,q.b+q.a,q.n+q.a,q.ans+q.v,q.b-q.v].filter((x,k,ar)=>x>0&&!used.has(x)&&ar.indexOf(x)==k).slice(0,3);P={i,q,ch:shuf([...nums,...dec,"+","−","×"].map(String)).map((v,k)=>({id:k,v})),pl:{},res:null,ok:{}};sel=null;att=0;show=0;msg="";draw()}
+go(0);
+</script></body></html>
